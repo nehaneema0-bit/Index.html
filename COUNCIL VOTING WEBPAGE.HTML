@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SDPS International School</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(135deg,#0077b6,#00b4d8);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    max-width:550px;
+    background:white;
+    border-radius:15px;
+    padding:35px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+.school-name{
+    color:#003366;
+    font-size:32px;
+    font-weight:bold;
+    margin-bottom:8px;
+}
+
+.sub-title{
+    color:#444;
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+button{
+    width:220px;
+    padding:15px;
+    margin:10px;
+    font-size:18px;
+    font-weight:bold;
+    color:white;
+    background:#007BFF;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0056b3;
+    transform:scale(1.05);
+}
+
+.done{
+    background:#28a745;
+}
+
+.done:hover{
+    background:#1e7e34;
+}
+</style>
+
+<script>
+function openLink(link){
+    window.open(link, "_blank");
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="school-name">
+        SDPS INTERNATIONAL SCHOOL
+    </div>
+    <div class="school-name">
+       Council voting
+    </div>
+
+    <div class="sub-title">
+        Google Drive Access Portal
+    </div>
+
+    <button onclick="openLink('https://forms.gle/1TsES67rMvNxbBbWA')">GENERAL BODIES</button><br>
+
+    <button onclick="openLink('https://forms.gle/qWVfiG9gxhv6QaNt9')">BETWA HOUSE</button><br>
+
+    <button onclick="openLink('https://forms.gle/9hnm9i5Dpm7RhDW39')">NARMADA HOUSE</button><br>
+
+    <button onclick="openLink('https://forms.gle/nBpWGs8CKLwqMJJ97')">SHIPRA HOUSE</button><br>
+
+    <button onclick="openLink('https://forms.gle/wLw6N7tPjGfGTNMF9')">TAPTI HOUSE</button><br>
+
+    <button class="done" onclick="openLink('YOUR_DRIVE_LINK_DONE')">
+        DONE
+    </button>
+
+</div>
+
+</body>
+</html>
